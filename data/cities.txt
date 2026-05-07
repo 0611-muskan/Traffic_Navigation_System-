@@ -1,0 +1,74 @@
+# Smart Traffic Navigation System city graph data
+# Format:
+# CITY <CityName>
+# LOCATION <Name> <x> <y>
+# ROAD <From> <To> <distance> <trafficDelay>
+# ENDCITY
+
+CITY Delhi
+LOCATION ConnaughtPlace 5 5
+LOCATION IndiaGate 7 5
+LOCATION AIIMS 6 3
+LOCATION KarolBagh 3 5
+LOCATION Rohini 1 7
+LOCATION Saket 8 1
+LOCATION LajpatNagar 8 3
+LOCATION Akshardham 10 5
+ROAD ConnaughtPlace IndiaGate 3.0 1.2
+ROAD ConnaughtPlace KarolBagh 3.5 0.9
+ROAD ConnaughtPlace AIIMS 4.0 1.5
+ROAD IndiaGate Akshardham 4.5 2.0
+ROAD IndiaGate LajpatNagar 3.0 0.7
+ROAD AIIMS Saket 4.0 1.8
+ROAD AIIMS LajpatNagar 2.5 0.6
+ROAD KarolBagh Rohini 6.0 0.5
+ROAD KarolBagh AIIMS 4.5 0.8
+ROAD LajpatNagar Saket 3.0 1.0
+ROAD LajpatNagar Akshardham 4.0 1.1
+ENDCITY
+
+CITY Mumbai
+LOCATION Andheri 2 6
+LOCATION Bandra 4 5
+LOCATION BKC 5 4
+LOCATION Powai 5 7
+LOCATION Dadar 7 4
+LOCATION LowerParel 8 3
+LOCATION CST 10 4
+LOCATION Colaba 11 2
+LOCATION Goregaon 1 5
+ROAD Andheri Bandra 4.0 1.2
+ROAD Andheri Powai 5.0 0.9
+ROAD Andheri Goregaon 3.0 0.6
+ROAD Bandra BKC 2.0 1.0
+ROAD Bandra Dadar 4.0 1.4
+ROAD BKC Powai 4.0 0.7
+ROAD BKC LowerParel 5.0 1.6
+ROAD Dadar LowerParel 2.0 0.8
+ROAD Dadar CST 4.0 1.5
+ROAD LowerParel Colaba 5.5 1.1
+ROAD CST Colaba 3.5 0.9
+ENDCITY
+
+CITY Noida
+LOCATION Sector18 3 4
+LOCATION BotanicalGarden 5 4
+LOCATION CityCentre 5 2
+LOCATION Sector62 8 4
+LOCATION FilmCity 3 2
+LOCATION PariChowk 2 0
+LOCATION Sector137 6 1
+LOCATION KnowledgePark 9 2
+LOCATION JewarLink 10 0
+ROAD Sector18 BotanicalGarden 2.0 0.8
+ROAD Sector18 FilmCity 2.5 0.5
+ROAD BotanicalGarden CityCentre 2.0 0.6
+ROAD BotanicalGarden Sector62 4.0 1.0
+ROAD BotanicalGarden Sector137 3.5 0.9
+ROAD CityCentre PariChowk 4.0 0.7
+ROAD Sector62 KnowledgePark 3.0 1.2
+ROAD Sector137 JewarLink 5.0 0.8
+ROAD PariChowk Sector137 4.5 0.9
+ROAD FilmCity PariChowk 3.5 0.7
+ROAD KnowledgePark JewarLink 3.0 1.1
+ENDCITY

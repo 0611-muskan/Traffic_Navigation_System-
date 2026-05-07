@@ -1,0 +1,83 @@
+<!-- <!DOCTYPE html> -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic Navigation System</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="home">
+    <main class="shell">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">City-Wise Route Intelligence</p>
+                <h1>Smart Traffic Navigation System</h1>
+                <p class="subcopy">
+                    Explore graph-powered navigation across Delhi, Mumbai, and Noida with shortest-path analysis,
+                    traffic-aware routing, and route comparison in one clean interface.
+                </p>
+            </div>
+            <div class="hero-map">
+                <div class="map-grid"></div>
+                <div class="map-node top-left">Delhi</div>
+                <div class="map-node mid-right">Mumbai</div>
+                <div class="map-node bottom-left">Noida</div>
+                <div class="map-line one"></div>
+                <div class="map-line two"></div>
+                <div class="map-line three"></div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <p class="section-kicker">Plan a Route</p>
+                    <h2>Mini Google Maps-Like Navigation</h2>
+                </div>
+                <div class="badge">C++ Backend + Browser UI</div>
+            </div>
+
+            <form id="route-form" class="route-form">
+                <label>
+                    <span>City</span>
+                    <select id="city" name="city" required></select>
+                </label>
+
+                <label>
+                    <span>Source</span>
+                    <input id="source" name="source" list="locations-list" placeholder="Enter source location" required>
+                </label>
+
+                <label>
+                    <span>Destination</span>
+                    <input id="destination" name="destination" list="locations-list" placeholder="Enter destination location" required>
+                </label>
+
+                <datalist id="locations-list"></datalist>
+
+                <div class="actions">
+                    <button type="submit" class="primary-btn">Find Best Route</button>
+                    <a class="secondary-btn" href="/result.html">View Last Result</a>
+                </div>
+            </form>
+        </section>
+
+        <section class="insights-grid">
+            <article class="info-card">
+                <h3>Algorithms Included</h3>
+                <p>Dijkstra for shortest path, A* for heuristic search, and Floyd Warshall structure for all-pairs analysis.</p>
+            </article>
+            <article class="info-card">
+                <h3>Traffic Simulation</h3>
+                <p>Each road carries a dynamic traffic delay so the fastest route can differ from the shortest one.</p>
+            </article>
+            <article class="info-card">
+                <h3>Interview-Ready Output</h3>
+                <p>Route sequences, total distances, alternatives, and city-wise graph modeling are all visible end to end.</p>
+            </article>
+        </section>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+<!-- </html> -->

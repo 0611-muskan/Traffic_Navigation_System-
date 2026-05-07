@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Result</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="result">
+    <main class="shell shell-result">
+        <section class="result-topbar">
+            <div>
+                <p class="eyebrow">Route Summary</p>
+                <h1>Navigation Result</h1>
+            </div>
+            <a class="secondary-btn" href="/">Back to Home</a>
+        </section>
+
+        <section id="status-card" class="panel status-card">
+            <div class="loading-state">Loading the latest route from the C++ backend...</div>
+        </section>
+
+        <section class="result-grid">
+            <article class="panel route-card">
+                <div class="route-head">
+                    <div>
+                        <p class="section-kicker">Shortest</p>
+                        <h2>Distance-Optimized Route</h2>
+                    </div>
+                    <span id="shortest-distance" class="metric-pill">-- km</span>
+                </div>
+                <div id="shortest-path" class="path-visual"></div>
+            </article>
+
+            <article class="panel route-card">
+                <div class="route-head">
+                    <div>
+                        <p class="section-kicker">Fastest</p>
+                        <h2>Traffic-Aware Route</h2>
+                    </div>
+                    <span id="fastest-distance" class="metric-pill accent">-- km</span>
+                </div>
+                <div id="fastest-path" class="path-visual"></div>
+            </article>
+        </section>
+
+        <section class="result-grid">
+            <article class="panel route-card">
+                <div class="route-head">
+                    <div>
+                        <p class="section-kicker">A*</p>
+                        <h2>Heuristic Suggestion</h2>
+                    </div>
+                    <span id="astar-distance" class="metric-pill soft">-- km</span>
+                </div>
+                <div id="astar-path" class="path-visual"></div>
+            </article>
+
+            <article class="panel route-card">
+                <div class="route-head">
+                    <div>
+                        <p class="section-kicker">Alternatives</p>
+                        <h2>Route Comparison</h2>
+                    </div>
+                </div>
+                <div id="alternatives" class="alternatives-list"></div>
+            </article>
+        </section>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+</html>
